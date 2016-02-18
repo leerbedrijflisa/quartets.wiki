@@ -19,3 +19,6 @@ Iteration 7
   * `StartView` (new, the old one is obsolete)
   * `LockView` -> `IdleView`
   * `GiveCardView` -> `HandOverView`
+  * `AskCardView` -> `RequestView`
+  * `YesNoView` -> `ConfirmationView`
+  * `EndView` -> `EmptyHandView`
