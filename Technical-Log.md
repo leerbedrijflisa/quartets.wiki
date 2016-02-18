@@ -9,7 +9,7 @@ Iteration 7
   * We'll add a row each time the player requests a card.
   * The table has the following fields:
     * `timestamp`
-    * `timeBeforeTap`: the time in milliseconds between the moment the `RequestCardView` opens and the moment the player taps a card. (`int`)
+    * `timeBeforeTap`: the time in milliseconds between the moment the `RequestView` opens and the moment the player taps a card. (`int`)
     * `cardIndex`: the number of cards that have been shown before the player tapped a card plus one. (`int`)
     * `delaySetting`: the delay in milliseconds between showing two cards, as set at the start of the game. Note that for now, the supervisor can't set this yet, so it always has the default setting; we store it for future use. (`int`)
 * You can access the statistics page through a hidden button on the `HandEditorView`.
