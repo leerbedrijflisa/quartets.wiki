@@ -1,3 +1,17 @@
+8Iteration 8
+-----------
+
+* You can scan cards using the barcode on the back of a card to edit your hand or handover a card. 
+* We will be using barcodes instead of qr-codes because these are much faster. 
+* A barcode must be black on white. 
+* A barcode is contains the following values:
+  * `Deck`: the indentifier that each set of cards has.
+  * `Category`: the indentifier of the category.
+  * `Card`: the indentifier of the card.
+* The value a barcode returns looks similar to this `010101`. This would be the first card, from the first catefory in the first deck of cards.
+
+***
+
 Iteration 7
 -----------
 
