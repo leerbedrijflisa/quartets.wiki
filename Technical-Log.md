@@ -1,4 +1,4 @@
-8Iteration 8
+Iteration 8
 -----------
 
 * You can scan cards using the barcode on the back of a card to edit your hand or handover a card. 
